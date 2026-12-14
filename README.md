@@ -2,6 +2,8 @@
 
 一个配色鲜艳的 Windows 桌面闹钟，只用 Python 标准库（Tkinter），无需安装第三方包。
 
+<img src="docs/screenshot.png" alt="桌面闹钟主界面" width="420">
+
 ## 功能
 
 - 渐变色大时钟，显示当前日期和距下次响铃的时间
