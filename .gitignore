@@ -1,0 +1,5 @@
+# 个人闹钟数据
+alarms.json
+alarms.tmp
+alarms.bak
+__pycache__/
